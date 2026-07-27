@@ -1,0 +1,20 @@
+{
+  "name": "令和８年7月24日実施　沖縄総合事務局 個人タクシー法令試験問題",
+  "short_name": "沖縄法令試験",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f4c81",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
